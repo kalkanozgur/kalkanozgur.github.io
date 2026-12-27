@@ -1,0 +1,2 @@
+# Jekyll leaves out folders that start with a dot.
+include: [".well-known"]

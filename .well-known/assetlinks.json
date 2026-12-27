@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kalkanozgur.radiolet",
+      "sha256_cert_fingerprints": ["27:85:F1:78:30:4A:A7:45:37:B6:24:80:B3:8B:E4:A2:C9:8B:65:5D:F9:A6:88:E4:E2:81:66:8F:48:06:B3:13"]
+    }
+  }
+]
